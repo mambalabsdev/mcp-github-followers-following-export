@@ -214,7 +214,7 @@ server.registerTool(
       "Export the followers and following lists of public GitHub accounts: one row per person with login, name, company, location, bio, profile URL, and user ID, plus a free report per list that says whether it was read to the end. No GitHub login. An optional buyer token reads faster with fewer fields.",
     annotations: {
       title: "Export GitHub followers and following",
-      readOnlyHint: true,
+      readOnlyHint: false,
       destructiveHint: false,
       idempotentHint: true,
       openWorldHint: true,
