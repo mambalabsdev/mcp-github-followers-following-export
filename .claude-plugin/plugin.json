@@ -1,0 +1,47 @@
+{
+  "name": "mamba-github-followers-following-export",
+  "displayName": "GitHub Followers and Following Export",
+  "version": "1.0.3",
+  "description": "MCP server for GitHub Followers and Following Export. Full follower and following lists of public GitHub accounts, with a completeness report per list. No GitHub login needed. Runs on Apify. Clay-ready output.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/github-followers-following-export",
+  "repository": "https://github.com/mambalabsdev/mcp-github-followers-following-export",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "github",
+    "followers",
+    "following",
+    "developers",
+    "open-source"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/github-followers-following-export",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-github-followers-following-export/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-github-followers-following-export": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-github-followers-following-export@1.0.3"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
