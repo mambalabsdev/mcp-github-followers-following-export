@@ -18,7 +18,7 @@ An MCP server for the Mamba Labs GitHub Followers and Following Export actor on 
 
 ## What it does
 
-Give GitHub usernames or profile URLs. For each one you get a row per follower or followed account, with login, name, company, location, bio, profile URL, and user ID, and a free report row per list that states the count GitHub declares and whether the list was read to the end.
+Give GitHub usernames or profile URLs. For each one you get a row per follower or followed account, with login, name, company, the GitHub organization the person tags as employer (company_org_login), location, bio, profile URL, and user ID, and a free report row per list that states the count GitHub declares and whether the list was read to the end.
 
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 
