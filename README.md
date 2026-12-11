@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs GitHub Followers and Following Export actor on Apify. Export the followers and following lists of public GitHub accounts as flat rows.
 
+![GitHub Followers and Following Export output sample](docs/screenshots/github-followers-following-export.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
