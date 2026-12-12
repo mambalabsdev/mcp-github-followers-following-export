@@ -1,7 +1,7 @@
 {
   "name": "mamba-github-followers-following-export",
   "displayName": "GitHub Followers and Following Export",
-  "version": "1.0.3",
+  "version": "1.0.5",
   "description": "MCP server for GitHub Followers and Following Export. Full follower and following lists of public GitHub accounts, with a completeness report per list. No GitHub login needed. Runs on Apify. Clay-ready output.",
   "author": {
     "name": "Mamba Labs",
@@ -37,7 +37,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-github-followers-following-export@1.0.3"
+        "@mambalabsdev/mcp-github-followers-following-export@1.0.5"
       ],
       "env": {
         "APIFY_TOKEN": "${user_config.apify_token}"
